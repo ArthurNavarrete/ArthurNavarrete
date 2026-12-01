@@ -9,8 +9,7 @@ Antes da faculdade de dados, passei pelo varejo (Pão de Açúcar) e pela logís
 - Pesquisa Operacional (transporte e designação)
 - Análise de redes sociais
 
-## Metas para 2027
-Cursar o 3º ano de Ciência de Dados, fazer um curso complementar e buscar um estágio na área.
+
 
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/arthur-navarrete/)
