@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Arthur 👋
 
-<!--
-**ArthurNavarrete/ArthurNavarrete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Ciência de Dados e Pesquisa Operacional** na PUC-SP.
+Antes da faculdade de dados, passei pelo varejo (Pão de Açúcar) e pela logística (Anjun), e hoje junto essa prática com análise de dados e otimização.
 
-Here are some ideas to get you started:
+## O que eu estudo
+- Python, pandas e scikit-learn
+- Machine Learning e clusterização
+- Pesquisa Operacional (transporte e designação)
+- Análise de redes sociais
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Metas para 2027
+Cursar o 3º ano de Ciência de Dados, fazer um curso complementar e buscar um estágio na área.
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/arthur-navarrete/)
